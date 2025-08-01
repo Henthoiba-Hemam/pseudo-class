@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pseudo-Classes Example</title>
+  <style>
+    button:hover {
+      background-color: lightgreen;
+    }
+
+    input:focus {
+      border: 2px solid blue;
+      outline: none;
+    }
+
+    li:first-child {
+      color: red;
+    }
+
+    li:nth-child(3) {
+      color: orange;
+    }
+
+    button:active {
+      background-color: lightcoral;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Pseudo-Class Examples</h1>
+
+  <button>Hover or Click Me</button>
+  <br><br>
+
+  <input type="text" placeholder="Click here and focus">
+  <br><br>
+
+  <ul>
+    <li>First item</li>
+    <li>Second item</li>
+    <li>Third item</li>
+    <li>Fourth item</li>
+  </ul>
+
+</body>
+</html>
